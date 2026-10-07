@@ -1,3 +1,9 @@
 .center-img {
   text-align: center;
 }
+
+.center-table {
+  margin: 0 auto;
+  border: solid;
+  width: 100%;
+}
